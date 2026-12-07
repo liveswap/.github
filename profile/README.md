@@ -19,4 +19,4 @@
 
 ## Open Resources in This Organization
 
-We publish practical setup kits, OBS scene templates, lip-sync calibration utilities, and hardware/workflow comparisons for creators running real-time AI video in streams and calls.
+- **[liveswap/awesome-live-face-swap](https://github.com/liveswap/awesome-live-face-swap)** — 2026 directory of cloud no-GPU and local open-source live webcam AI tools, platform virtual-camera routing guides, ready-to-import 16:9 & 9:16 OBS Scene Collections, a zero-upload 60fps browser lip-sync offset meter, and a reference image preflight checker.
